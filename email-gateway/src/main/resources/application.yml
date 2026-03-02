@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: email-gateway
+  profiles:
+    active: dev
+
+server:
+  port: 8080
+  servlet:
+    context-path: /api
+
+logging:
+  level:
+    root: INFO
+    com.emailgateway: DEBUG
+
+aws:
+  ses:
+    region: us-east-1
+    # 配置你的AWS凭证，或使用环境变量 AWS_ACCESS_KEY_ID 和 AWS_SECRET_ACCESS_KEY
+    # access-key: your-access-key
+    # secret-key: your-secret-key
